@@ -1,0 +1,6 @@
+{
+  "name": "Novera",
+  "description": "Bilingual Bengali & English luxury eCommerce storefront and 3D Admin ERP with offline-first IndexedDB + localStorage persistence, smart catalog ranking, checkout, order tracking, and print-ready botanical invoices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

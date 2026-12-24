@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "Nuvera — Storefront & 3D ERP",
+  "short_name": "Nuvera",
+  "description": "Bilingual Bengali & English luxury eCommerce storefront and 3D Admin ERP with offline-first persistence and printable invoices.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#32040f",
+  "theme_color": "#0f4c3a",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
